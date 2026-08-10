@@ -126,7 +126,8 @@ ol {
 /* ─── HERO DARK ─── */
 .hero-dark {
     position: relative;
-    background: black;
+    background: url(img/all-tools-bg.png) no-repeat;
+    background-size: cover;
     padding: 87px 32px;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -174,7 +175,7 @@ ol {
 }
 
 .banner-cta button {
-    background: #388273;
+    background: linear-gradient(180deg, #212529 -26.92%, #60e39a 117.95%);
     color: #fff;
     font-weight: 600;
     font-size: 1rem;
@@ -427,7 +428,8 @@ ol {
 
 .all-tools {
     position: relative;
-    background: black;
+    background: url(img/all-tools-bg.png);
+    background-size: cover;
     padding: 87px 32px;
     display: grid;
     grid-template-columns: 2fr 1fr;
